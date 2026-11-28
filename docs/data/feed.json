@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-11-27T20:30:06.654Z",
+  "updatedAt": "2026-11-28T19:23:37.463Z",
   "industry": {
     "items": [
+      {
+        "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+        "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+        "source": "The New Stack",
+        "published": "2026-11-28T17:00:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+        "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+        "source": "The New Stack",
+        "published": "2026-11-28T16:00:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+        "url": "https://thenewstack.io/karpathy-claude-code-map/",
+        "source": "The New Stack",
+        "published": "2026-11-28T15:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
       {
         "title": "AWS Nitro Sandboxes give AI agents a place to run",
         "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/",
@@ -237,35 +270,6 @@
           "development",
           "observability",
           "networking"
-        ]
-      },
-      {
-        "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
-        "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
-        "source": "Google Cloud Blog",
-        "published": "2026-11-24T17:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "These are the gifts developers will actually want",
-        "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-        "source": "GitHub Blog",
-        "published": "2026-11-24T16:00:00.000Z",
-        "topics": [
-          "development"
-        ]
-      },
-      {
-        "title": "Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium",
-        "url": "https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/",
-        "source": "Google Cloud Blog",
-        "published": "2026-11-24T15:02:00.000Z",
-        "topics": [
-          "networking",
-          "development"
         ]
       }
     ]
