@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-05T19:42:46.813Z",
+  "updatedAt": "2026-12-06T19:43:09.073Z",
   "industry": {
     "items": [
+      {
+        "title": "The migration pattern that turns rollback into a config change, not a fire drill",
+        "url": "https://thenewstack.io/compute-pointer-migration-rollback/",
+        "source": "The New Stack",
+        "published": "2026-12-06T16:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Try again, please: Why coding agents should go back and check their work.",
+        "url": "https://thenewstack.io/coding-agents-try-again/",
+        "source": "The New Stack",
+        "published": "2026-12-06T16:00:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up",
+        "url": "https://thenewstack.io/camille-fournier-system-context/",
+        "source": "The New Stack",
+        "published": "2026-12-06T15:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
       {
         "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
         "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
@@ -36,8 +69,8 @@
         ]
       },
       {
-        "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
-        "url": "https://thenewstack.io/claude-prompt-cache-costs/",
+        "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+        "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
         "source": "The New Stack",
         "published": "2026-12-05T15:30:00.000Z",
         "topics": [
@@ -47,8 +80,8 @@
         ]
       },
       {
-        "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
-        "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
+        "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+        "url": "https://thenewstack.io/claude-prompt-cache-costs/",
         "source": "The New Stack",
         "published": "2026-12-05T15:30:00.000Z",
         "topics": [
@@ -101,6 +134,26 @@
         ]
       },
       {
+        "title": "What’s new with Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-04T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-04T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
         "title": "A guide to improve your brand safety",
         "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
         "source": "Google Cloud Blog",
@@ -123,26 +176,6 @@
       {
         "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
         "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-04T17:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "What’s new with Google Cloud",
-        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-04T17:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-        "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
         "source": "Google Cloud Blog",
         "published": "2026-12-04T17:00:00.000Z",
         "topics": [
@@ -233,38 +266,6 @@
         "topics": [
           "observability",
           "monitoring"
-        ]
-      },
-      {
-        "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
-        "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-03T23:55:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "OpenAI tested six AI models for safety — every one performed better in production",
-        "url": "https://thenewstack.io/openai-safety-eval-awareness/",
-        "source": "The New Stack",
-        "published": "2026-12-03T22:13:40.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
-        "url": "https://thenewstack.io/vercel-mcp-inference-tools/",
-        "source": "The New Stack",
-        "published": "2026-12-03T20:25:04.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
         ]
       }
     ]
