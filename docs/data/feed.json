@@ -1,12 +1,32 @@
 {
-  "updatedAt": "2026-12-06T19:43:09.073Z",
+  "updatedAt": "2026-12-08T22:52:01.571Z",
   "industry": {
     "items": [
       {
-        "title": "The migration pattern that turns rollback into a config change, not a fire drill",
-        "url": "https://thenewstack.io/compute-pointer-migration-rollback/",
+        "title": "Secure your repository in two minutes with gh secure",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "source": "GitHub Blog",
+        "published": "2026-12-08T20:06:26.000Z",
+        "topics": [
+          "development"
+        ]
+      },
+      {
+        "title": "Making sites using Cloudflare easier to find",
+        "url": "https://blog.cloudflare.com/ai-discovery/",
+        "source": "Cloudflare Blog",
+        "published": "2026-12-08T19:06:08.000Z",
+        "topics": [
+          "networking",
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "This $3 billion AI startup scaled to 200 employees without a single product manager",
+        "url": "https://thenewstack.io/serval-no-product-managers/",
         "source": "The New Stack",
-        "published": "2026-12-06T16:30:00.000Z",
+        "published": "2026-12-08T19:05:13.000Z",
         "topics": [
           "development",
           "observability",
@@ -14,97 +34,20 @@
         ]
       },
       {
-        "title": "Try again, please: Why coding agents should go back and check their work.",
-        "url": "https://thenewstack.io/coding-agents-try-again/",
-        "source": "The New Stack",
-        "published": "2026-12-06T16:00:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up",
-        "url": "https://thenewstack.io/camille-fournier-system-context/",
-        "source": "The New Stack",
-        "published": "2026-12-06T15:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
-        "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
-        "source": "The New Stack",
-        "published": "2026-12-05T17:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
-        "url": "https://thenewstack.io/ai-agent-trust-gap/",
-        "source": "The New Stack",
-        "published": "2026-12-05T17:00:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Why are we still fighting agents over code review?",
-        "url": "https://thenewstack.io/review-decisions-not-diffs/",
-        "source": "The New Stack",
-        "published": "2026-12-05T16:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
-        "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
-        "source": "The New Stack",
-        "published": "2026-12-05T15:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
-        "url": "https://thenewstack.io/claude-prompt-cache-costs/",
-        "source": "The New Stack",
-        "published": "2026-12-05T15:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
         "source": "OpenAI Blog",
-        "published": "2026-12-05T09:00:00.000Z",
+        "published": "2026-12-08T18:00:00.000Z",
         "topics": [
           "ai",
           "development"
         ]
       },
       {
-        "title": "What keeps CTOs up at night? An AI agent’s next move.",
-        "url": "https://thenewstack.io/kubernetes-ai-agent-approvals/",
+        "title": "How InfluxDB takes physical AI to the cloud — and into the future",
+        "url": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/",
         "source": "The New Stack",
-        "published": "2026-12-04T21:36:13.000Z",
+        "published": "2026-12-08T17:58:11.000Z",
         "topics": [
           "development",
           "observability",
@@ -112,10 +55,10 @@
         ]
       },
       {
-        "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
-        "url": "https://thenewstack.io/rex-terminal-coding-agents/",
+        "title": "Vercel CTO: The container is dying",
+        "url": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/",
         "source": "The New Stack",
-        "published": "2026-12-04T20:28:55.000Z",
+        "published": "2026-12-08T17:30:00.000Z",
         "topics": [
           "development",
           "observability",
@@ -123,10 +66,70 @@
         ]
       },
       {
-        "title": "AI-driven development: How resilience and speed go hand-in-hand",
-        "url": "https://thenewstack.io/ai-development-speed-resilience/",
+        "title": "Building Twist, a multimodal content understanding platform",
+        "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-08T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+        "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-08T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Developer's guide to Nano Banana 3",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-08T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-08T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+        "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-08T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "The ultimate Nano Banana 3 prompting guide",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-08T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Ringleader helps you safely wrangle your AI agents from your smartphone",
+        "url": "https://thenewstack.io/ringleader-ai-agent-workstations/",
         "source": "The New Stack",
-        "published": "2026-12-04T18:49:52.000Z",
+        "published": "2026-12-08T16:36:12.000Z",
         "topics": [
           "development",
           "observability",
@@ -134,135 +137,127 @@
         ]
       },
       {
-        "title": "What’s new with Google Cloud",
-        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+        "title": "Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs",
+        "url": "https://thenewstack.io/google-axion-cpu-agents/",
+        "source": "The New Stack",
+        "published": "2026-12-08T16:14:48.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Meta’s cheapest AI model just got 30% cheaper",
+        "url": "https://thenewstack.io/muse-ember-price-cut/",
+        "source": "The New Stack",
+        "published": "2026-12-08T16:11:40.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
+        "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
         "source": "Google Cloud Blog",
-        "published": "2026-12-04T17:00:00.000Z",
+        "published": "2026-12-08T16:00:00.000Z",
         "topics": [
           "networking",
           "development"
         ]
       },
       {
-        "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-        "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-04T17:00:00.000Z",
+        "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+        "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "source": "The New Stack",
+        "published": "2026-12-08T15:49:43.000Z",
         "topics": [
-          "networking",
-          "development"
+          "development",
+          "observability",
+          "networking"
         ]
       },
       {
-        "title": "A guide to improve your brand safety",
-        "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-04T17:00:00.000Z",
+        "title": "Google triples Gemini Decisions API rate limits",
+        "url": "https://thenewstack.io/gemini-decisions-limit-triples/",
+        "source": "The New Stack",
+        "published": "2026-12-08T15:38:52.000Z",
         "topics": [
-          "networking",
-          "development"
+          "development",
+          "observability",
+          "networking"
         ]
       },
       {
-        "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
-        "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-04T17:00:00.000Z",
+        "title": "From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads",
+        "url": "https://thenewstack.io/influxdb-3-cloud-azure/",
+        "source": "The New Stack",
+        "published": "2026-12-08T15:25:41.000Z",
         "topics": [
-          "networking",
-          "development"
+          "development",
+          "observability",
+          "networking"
         ]
       },
       {
-        "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
-        "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-04T17:00:00.000Z",
+        "title": "AI coding agents are forcing us to automate verification",
+        "url": "https://thenewstack.io/automate-ai-agent-verification/",
+        "source": "The New Stack",
+        "published": "2026-12-08T14:00:00.000Z",
         "topics": [
-          "networking",
-          "development"
+          "development",
+          "observability",
+          "networking"
         ]
       },
       {
-        "title": "Expanding AI access for California’s public servants",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "title": "Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation.",
+        "url": "https://thenewstack.io/meta-velox-linux-foundation/",
+        "source": "The New Stack",
+        "published": "2026-12-08T12:27:27.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
         "source": "OpenAI Blog",
-        "published": "2026-12-04T16:00:00.000Z",
+        "published": "2026-12-08T08:00:00.000Z",
         "topics": [
           "ai",
           "development"
         ]
       },
       {
-        "title": "Harvard studied 445 million work events. AI sped up coding, but not shipping.",
-        "url": "https://thenewstack.io/ai-coding-delivery-gap/",
-        "source": "The New Stack",
-        "published": "2026-12-04T14:48:37.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Claude Code will now summarize your session at 400K tokens instead of 1M",
-        "url": "https://thenewstack.io/claude-code-400k-autocompact/",
-        "source": "The New Stack",
-        "published": "2026-12-04T14:37:36.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens",
-        "url": "https://thenewstack.io/alibaba-qwen4-open-weights/",
-        "source": "The New Stack",
-        "published": "2026-12-04T14:01:44.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.",
-        "url": "https://thenewstack.io/gemini-live-voice-coding/",
-        "source": "The New Stack",
-        "published": "2026-12-04T13:59:21.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
-        "url": "https://thenewstack.io/aws-strands-stash-context/",
-        "source": "The New Stack",
-        "published": "2026-12-04T10:49:08.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Sierra completes 3 months of work in 2 days with Codex",
-        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
         "source": "OpenAI Blog",
-        "published": "2026-12-04T00:00:00.000Z",
+        "published": "2026-12-08T05:00:00.000Z",
         "topics": [
           "ai",
           "development"
         ]
       },
       {
-        "title": "Datadog at NeurIPS 2026",
-        "url": "https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/",
+        "title": "Looking back at a year of running on Datadog On-Call",
+        "url": "https://www.datadoghq.com/blog/looking-back-at-a-year-of-running-on-datadog-on-call/",
         "source": "Datadog Engineering",
-        "published": "2026-12-04T00:00:00.000Z",
+        "published": "2026-12-08T00:00:00.000Z",
+        "topics": [
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "Highlights from AWS re:Invent 2026: Running AI agents in production",
+        "url": "https://www.datadoghq.com/blog/aws-reinvent-2026-recap/",
+        "source": "Datadog Engineering",
+        "published": "2026-12-08T00:00:00.000Z",
         "topics": [
           "observability",
           "monitoring"
@@ -273,74 +268,82 @@
   "cisco": {
     "items": [
       {
-        "title": "Map the cryptography in your Cisco network: A PQC field guide",
-        "url": "https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide",
+        "title": "Data center modernization: The potential $21.7M impact of Cisco UCS",
+        "url": "https://blogs.cisco.com/datacenter/data-center-modernization-the-potential-21-7m-impact-of-cisco-ucs",
         "source": "Cisco Blogs",
-        "published": "2026-12-05T00:59:43.000Z",
+        "published": "2026-12-08T20:33:53.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "Hit fast-forward on Wi Fi security for the quantum era",
-        "url": "https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era",
+        "title": "AI Writes the Code. Our System Decides if It Ships.",
+        "url": "https://blogs.cisco.com/security/ai-writes-the-code-our-system-decides-if-it-ships",
         "source": "Cisco Blogs",
-        "published": "2026-12-04T23:49:44.000Z",
+        "published": "2026-12-08T18:00:37.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "Free Catalyst Switches. Real Ones.",
-        "url": "https://blogs.cisco.com/cisco-devnet/devnet-sandbox-catalyst-9300-9200cx",
+        "title": "Bridging the Timing Gap: How Cisco Capital Powers AI-Era Cyber Defense",
+        "url": "https://blogs.cisco.com/partner/bridging-the-timing-gap-how-cisco-capital-powers-ai-era-cyber-defense",
         "source": "Cisco Blogs",
-        "published": "2026-12-04T18:00:31.000Z",
+        "published": "2026-12-08T17:30:30.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "Being the bridge: Celebrating Cisco’s Community Impact Champions",
-        "url": "https://blogs.cisco.com/our-corporate-purpose/being-the-bridge-celebrating-ciscos-community-impact-champions",
+        "title": "Agent Experience: New features for you and your AI agent in developer docs",
+        "url": "https://blogs.cisco.com/cisco-devnet/agent-experience-features",
         "source": "Cisco Blogs",
-        "published": "2026-12-04T17:00:29.000Z",
+        "published": "2026-12-08T16:42:43.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "A Force Multiplier for the NOC: How MSPs Can Unlock Practical AgenticOps with Cisco IQ APIs",
-        "url": "https://blogs.cisco.com/partner/a-force-multiplier-for-the-noc-how-msps-can-unlock-practical-agenticops-with-cisco-iq-apis",
+        "title": "Cisco is a 2026 Gartner® Peer Insights™ Customers’ Choice for Enterprise Wired and Wireless LAN",
+        "url": "https://blogs.cisco.com/networking/cisco-named-2026-gartner-peer-insights-customers-choice-for-enterprise-wired-and-wireless-lan",
         "source": "Cisco Blogs",
-        "published": "2026-12-04T15:30:14.000Z",
+        "published": "2026-12-08T16:25:10.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "How global organizations are using Cisco to make their infrastructure AI-ready",
-        "url": "https://blogs.cisco.com/insidervoices/how-global-organizations-are-using-cisco-to-make-their-infrastructure-ai-ready",
+        "title": "Building the infrastructure for a digital society: An update on our sustainability strategy",
+        "url": "https://blogs.cisco.com/our-corporate-purpose/building-the-infrastructure-for-a-digital-society-an-update-on-our-sustainability-strategy",
         "source": "Cisco Blogs",
-        "published": "2026-12-03T19:00:38.000Z",
+        "published": "2026-12-08T15:00:16.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.",
-        "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate",
+        "title": "Alignment at Machine Speed: Eliminating Human Sample Annotation in Agentic Alignment",
+        "url": "https://blogs.cisco.com/ai/alignment-at-machine-speed-eliminating-human-sample-annotation-in-agentic-alignment",
         "source": "Cisco Blogs",
-        "published": "2026-12-03T18:00:05.000Z",
+        "published": "2026-12-07T21:06:41.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "Join the conversation: Modernizing Transportation Infrastructure with AI",
-        "url": "https://blogs.cisco.com/industrial-iot/join-the-conversation-modernizing-transportation-infrastructure-with-ai",
+        "title": "Built for What’s Next: The Customers Transforming Industry",
+        "url": "https://blogs.cisco.com/industrial-iot/built-for-whats-next-the-customers-transforming-industry",
         "source": "Cisco Blogs",
-        "published": "2026-12-02T18:42:54.000Z",
+        "published": "2026-12-07T17:49:15.000Z",
         "topics": [],
         "type": "article"
       },
       {
-        "title": "Secure, Scalable, and Under Your Control: The Case for Sovereign Resilience",
-        "url": "https://blogs.cisco.com/security/the-case-for-sovereign-resilience",
+        "title": "Cisco Decision Model 1: The decision plane for AgenticOps",
+        "url": "https://blogs.cisco.com/ai/cisco-decision-model-1-the-decision-plane-for-agenticops",
         "source": "Cisco Blogs",
-        "published": "2026-12-02T16:00:51.000Z",
+        "published": "2026-12-07T17:39:32.000Z",
+        "topics": [],
+        "type": "article"
+      },
+      {
+        "title": "The Switch Ep. 2: Optics - Connecting at the Speed of Light",
+        "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-switch-ep-2-optics-connecting-at-the-speed-of-light.html?source=rss",
+        "source": "Cisco Newsroom",
+        "published": "2026-12-07T13:00:00.000Z",
         "topics": [],
         "type": "article"
       },
@@ -383,19 +386,18 @@
         "published": "2026-11-24T14:06:00.000Z",
         "topics": [],
         "type": "article"
-      },
-      {
-        "title": "The Invisible Race",
-        "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/the-invisible-race.html?source=rss",
-        "source": "Cisco Newsroom",
-        "published": "2026-11-24T13:00:00.000Z",
-        "topics": [],
-        "type": "article"
       }
     ]
   },
   "thousandeyes": {
     "items": [
+      {
+        "title": "Wildcard Support for BSSID Filters in Dynamic Tags",
+        "url": "https://docs.thousandeyes.com/whats-new/changelog#wildcard-support-for-bssid-filters-in-dynamic-tags",
+        "source": "Release Notes",
+        "published": "2026-12-07T00:00:00.000Z",
+        "type": "release"
+      },
       {
         "title": "ThousandEyes Support & Lifecycle Updates: December 2026",
         "url": "https://docs.thousandeyes.com/whats-new/changelog#thousandeyes-support-lifecycle-updates-december-2026",
@@ -455,13 +457,6 @@
       {
         "title": "PAC File URL Validation for Enterprise Agents",
         "url": "https://docs.thousandeyes.com/whats-new/changelog#pac-file-url-validation-for-enterprise-agents",
-        "source": "Release Notes",
-        "published": "2026-11-17T00:00:00.000Z",
-        "type": "release"
-      },
-      {
-        "title": "Enterprise Agent Logging Transitions to rsyslog",
-        "url": "https://docs.thousandeyes.com/whats-new/changelog#enterprise-agent-logging-transitions-to-rsyslog",
         "source": "Release Notes",
         "published": "2026-11-17T00:00:00.000Z",
         "type": "release"
