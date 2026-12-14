@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-13T03:37:10.722Z",
+  "updatedAt": "2026-12-14T02:59:20.238Z",
   "industry": {
     "items": [
+      {
+        "title": "I’m running browser tests from my terminal in natural language",
+        "url": "https://thenewstack.io/natural-language-browser-testing/",
+        "source": "The New Stack",
+        "published": "2026-12-13T15:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
+        "url": "https://thenewstack.io/zero-shot-forecast-chronos-influxdb/",
+        "source": "The New Stack",
+        "published": "2026-12-13T14:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
       {
         "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
         "url": "https://thenewstack.io/ai-straining-cloud-infrastructure/",
@@ -241,28 +263,6 @@
         "published": "2026-12-10T22:01:44.000Z",
         "topics": [
           "development"
-        ]
-      },
-      {
-        "title": "Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge",
-        "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
-        "source": "The New Stack",
-        "published": "2026-12-10T20:50:59.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Why Fivetran thinks your AI agents need a dictionary",
-        "url": "https://thenewstack.io/anjan-kundavaram-fivetran-interview/",
-        "source": "The New Stack",
-        "published": "2026-12-10T19:04:38.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
         ]
       }
     ]
