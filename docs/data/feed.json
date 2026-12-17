@@ -1,7 +1,131 @@
 {
-  "updatedAt": "2026-12-16T20:38:39.958Z",
+  "updatedAt": "2026-12-17T17:28:26.696Z",
   "industry": {
     "items": [
+      {
+        "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+        "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-18T01:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "What’s new in PostgreSQL 19, now available in Cloud SQL",
+        "url": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-17T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
+        "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-17T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
+        "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-17T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
+        "url": "https://thenewstack.io/elastic-ai-sre-alerts/",
+        "source": "The New Stack",
+        "published": "2026-12-17T16:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "When you can see everything, why is an outage so hard to explain?",
+        "url": "https://thenewstack.io/elastic-metrics-cloud-outages/",
+        "source": "The New Stack",
+        "published": "2026-12-17T15:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "From fragmented to fluid: Connecting data to build the agentic future",
+        "url": "https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-17T07:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "url": "https://openai.com/business/customer-stories/perfectted",
+        "source": "OpenAI Blog",
+        "published": "2026-12-17T00:00:00.000Z",
+        "topics": [
+          "ai",
+          "development"
+        ]
+      },
+      {
+        "title": "How we measured whether our CI/CD tooling was ready for AI agents",
+        "url": "https://www.datadoghq.com/blog/engineering/measuring-agent-experience/",
+        "source": "Datadog Engineering",
+        "published": "2026-12-17T00:00:00.000Z",
+        "topics": [
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "Monitor Tensormesh Platform inference with Datadog",
+        "url": "https://www.datadoghq.com/blog/monitor-tensormesh-inference/",
+        "source": "Datadog Engineering",
+        "published": "2026-12-17T00:00:00.000Z",
+        "topics": [
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+        "url": "https://thenewstack.io/gemini-live-duplex-voice/",
+        "source": "The New Stack",
+        "published": "2026-12-16T23:01:14.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+        "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+        "source": "The New Stack",
+        "published": "2026-12-16T22:25:06.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
       {
         "title": "Closing the loop from AI insights to action with one semantic model",
         "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
@@ -135,140 +259,43 @@
           "networking",
           "development"
         ]
-      },
-      {
-        "title": "Which ADK runtime control to choose and when",
-        "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-16T17:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table.",
-        "url": "https://thenewstack.io/gemini-decision-2-model-leaderboard/",
-        "source": "The New Stack",
-        "published": "2026-12-16T16:41:57.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Microsoft takes on the challenge of governing AI agents at scale",
-        "url": "https://thenewstack.io/microsoft-ignite-2026-agentic-observability/",
-        "source": "The New Stack",
-        "published": "2026-12-16T15:51:51.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "FedRAMP compliance: The boundaries that most often get missed",
-        "url": "https://thenewstack.io/fedramp-authorization-boundary-compliance/",
-        "source": "The New Stack",
-        "published": "2026-12-16T15:00:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
-        "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/",
-        "source": "The New Stack",
-        "published": "2026-12-16T15:00:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Accelerating research and scientific discovery in the agentic era",
-        "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-16T15:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "What does a container host actually need? The Bottlerocket approach",
-        "url": "https://thenewstack.io/bottlerocket-minimal-container-os/",
-        "source": "The New Stack",
-        "published": "2026-12-16T14:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "A year in milliseconds: 2026 Radar Year in Review",
-        "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-        "source": "Cloudflare Blog",
-        "published": "2026-12-16T14:01:07.000Z",
-        "topics": [
-          "networking",
-          "observability",
-          "monitoring"
-        ]
-      },
-      {
-        "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-        "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-        "source": "Cloudflare Blog",
-        "published": "2026-12-16T14:00:00.000Z",
-        "topics": [
-          "networking",
-          "observability",
-          "monitoring"
-        ]
-      },
-      {
-        "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-        "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-        "source": "Cloudflare Blog",
-        "published": "2026-12-16T14:00:00.000Z",
-        "topics": [
-          "networking",
-          "observability",
-          "monitoring"
-        ]
-      },
-      {
-        "title": "Advancing sovereign hyperscaler innovation in Germany",
-        "url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-16T11:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
-        "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
-        "source": "The New Stack",
-        "published": "2026-12-16T00:00:40.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
       }
     ]
   },
   "cisco": {
     "items": [
+      {
+        "title": "How global organizations are using Cisco to empower and secure every worker, anywhere work happens",
+        "url": "https://blogs.cisco.com/insidervoices/how-global-organizations-are-using-cisco-to-empower-and-secure-every-worker-anywhere-work-happens",
+        "source": "Cisco Blogs",
+        "published": "2026-12-17T17:00:55.000Z",
+        "topics": [],
+        "type": "article"
+      },
+      {
+        "title": "CSO viewpoint: 2027 sustainability trends",
+        "url": "https://blogs.cisco.com/our-corporate-purpose/cso-viewpoint-2027-sustainability-trends",
+        "source": "Cisco Blogs",
+        "published": "2026-12-17T15:00:22.000Z",
+        "topics": [],
+        "type": "article"
+      },
+      {
+        "title": "From CLI to Pipeline: The Business Case for Network as Code",
+        "url": "https://blogs.cisco.com/customerexperience/from-cli-to-pipeline-the-business-case-for-network-as-code",
+        "source": "Cisco Blogs",
+        "published": "2026-12-17T14:46:06.000Z",
+        "topics": [],
+        "type": "article"
+      },
+      {
+        "title": "From the Antarctic Peninsula, a call to global action",
+        "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss",
+        "source": "Cisco Newsroom",
+        "published": "2026-12-17T13:00:00.000Z",
+        "topics": [],
+        "type": "article"
+      },
       {
         "title": "Cisco earns 31 TrustRadius 2027 Buyer’s Choice Awards",
         "url": "https://blogs.cisco.com/customerexperience/cisco-earns-31-trustradius-2027-buyers-choice-awards",
@@ -318,30 +345,6 @@
         "type": "article"
       },
       {
-        "title": "Closed Loop: Localize, Analyze, Prevent – Security Loop Series, Part 5",
-        "url": "https://blogs.cisco.com/cisco-devnet/security-loop-closed-loop-part-5",
-        "source": "Cisco Blogs",
-        "published": "2026-12-15T14:21:10.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "Fjords, Sagas and AI: AGNTCY at NDC AI 2026",
-        "url": "https://blogs.cisco.com/cisco-devnet/fjords-sagas-and-ai-agntcy-at-ndc-ai-2026",
-        "source": "Cisco Blogs",
-        "published": "2026-12-15T12:07:03.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "Why Responsible AI Skills Matter in Every Career",
-        "url": "https://blogs.cisco.com/learning/why-responsible-ai-skills-matter-in-every-career",
-        "source": "Cisco Blogs",
-        "published": "2026-12-15T12:00:11.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
         "title": "Stellar talent and a world-class network at the Brooklyn Paramount",
         "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss",
         "source": "Cisco Newsroom",
@@ -378,14 +381,6 @@
         "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-vision-to-reality-agentic-ai-at-cisco-live-melbourne.html?source=rss",
         "source": "Cisco Newsroom",
         "published": "2026-11-25T13:00:00.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "Cisco to Participate in December Events with the Financial Community",
-        "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-to-participate-in-december-events-with-the-financial-community.html?source=rss",
-        "source": "Cisco Press Releases",
-        "published": "2026-11-24T14:06:00.000Z",
         "topics": [],
         "type": "article"
       }
