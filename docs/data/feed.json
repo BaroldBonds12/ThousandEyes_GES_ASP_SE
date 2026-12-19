@@ -1,7 +1,103 @@
 {
-  "updatedAt": "2026-12-18T17:10:29.674Z",
+  "updatedAt": "2026-12-19T16:18:56.572Z",
   "industry": {
     "items": [
+      {
+        "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+        "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+        "source": "The New Stack",
+        "published": "2026-12-19T15:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+        "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+        "source": "The New Stack",
+        "published": "2026-12-19T15:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-18T21:30:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+        "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+        "source": "The New Stack",
+        "published": "2026-12-18T21:00:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+        "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-18T20:30:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
+        "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-18T20:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Why JetBrains is betting on a future beyond the IDE",
+        "url": "https://thenewstack.io/jetbrains-ai-technical-debt/",
+        "source": "The New Stack",
+        "published": "2026-12-18T19:13:52.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+        "url": "https://thenewstack.io/openai-gpt-live-video/",
+        "source": "The New Stack",
+        "published": "2026-12-18T18:10:53.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "How to choose the best coding LLM for your team",
+        "url": "https://thenewstack.io/choose-best-coding-llm/",
+        "source": "The New Stack",
+        "published": "2026-12-18T18:00:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
       {
         "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
         "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
@@ -35,8 +131,18 @@
         ]
       },
       {
-        "title": "The year in Google Cloud - 2026",
-        "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+        "title": "What’s new with Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-18T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "Interoperability and choice in the agentic era",
+        "url": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
         "source": "Google Cloud Blog",
         "published": "2026-12-18T17:00:00.000Z",
         "topics": [
@@ -47,6 +153,16 @@
       {
         "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
         "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-18T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
+        "title": "The year in Google Cloud - 2026",
+        "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
         "source": "Google Cloud Blog",
         "published": "2026-12-18T17:00:00.000Z",
         "topics": [
@@ -98,7 +214,7 @@
         ]
       },
       {
-        "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+        "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
         "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
         "source": "Google Cloud Blog",
         "published": "2026-12-18T16:30:00.000Z",
@@ -148,126 +264,19 @@
           "observability",
           "networking"
         ]
-      },
-      {
-        "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
-        "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/",
-        "source": "The New Stack",
-        "published": "2026-12-18T15:37:15.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "source": "OpenAI Blog",
-        "published": "2026-12-18T08:00:00.000Z",
-        "topics": [
-          "ai",
-          "development"
-        ]
-      },
-      {
-        "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
-        "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-18T01:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "Troubleshoot Amazon ECS workloads from your AI agent with the Datadog MCP Server",
-        "url": "https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/",
-        "source": "Datadog Engineering",
-        "published": "2026-12-18T00:00:00.000Z",
-        "topics": [
-          "observability",
-          "monitoring"
-        ]
-      },
-      {
-        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-        "source": "GitHub Blog",
-        "published": "2026-12-17T23:34:10.000Z",
-        "topics": [
-          "development"
-        ]
-      },
-      {
-        "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
-        "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
-        "source": "The New Stack",
-        "published": "2026-12-17T21:07:15.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "How enterprises can close the data compliance gap in the age of AI",
-        "url": "https://thenewstack.io/data-masking-compliance-exceptions/",
-        "source": "The New Stack",
-        "published": "2026-12-17T19:50:04.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
-        "url": "https://thenewstack.io/letta-multi-model-swarm/",
-        "source": "The New Stack",
-        "published": "2026-12-17T19:27:54.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
-        "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
-        "source": "The New Stack",
-        "published": "2026-12-17T19:25:40.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Meta makes the voice model that powers Muse available to developers",
-        "url": "https://thenewstack.io/meta-muse-realtime-voice/",
-        "source": "The New Stack",
-        "published": "2026-12-17T18:00:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Global post-election report",
-        "url": "https://openai.com/index/global-post-election-report",
-        "source": "OpenAI Blog",
-        "published": "2026-12-17T17:00:00.000Z",
-        "topics": [
-          "ai",
-          "development"
-        ]
       }
     ]
   },
   "cisco": {
     "items": [
+      {
+        "title": "Your Eyes Can Deceive You: Scaling Multi-MCP Assurance with ThousandEyes and Cisco IQ",
+        "url": "https://blogs.cisco.com/partner/your-eyes-can-deceive-you-scaling-multi-mcp-assurance-with-thousandeyes-and-cisco-iq",
+        "source": "Cisco Blogs",
+        "published": "2026-12-18T17:30:23.000Z",
+        "topics": [],
+        "type": "article"
+      },
       {
         "title": "The agentic security operations center is in full force at Cisco. Here’s what we’ve learned.",
         "url": "https://blogs.cisco.com/cisco-on-cisco/the-agentic-security-operations-center-is-in-full-force-at-cisco-heres-what-weve-learned",
@@ -337,14 +346,6 @@
         "url": "https://blogs.cisco.com/security/how-the-endpoint-taught-the-firewall-to-name-processes",
         "source": "Cisco Blogs",
         "published": "2026-12-16T16:00:07.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "A Quantum-Safe Foundation for Storage Networking: Cisco MDS Modular Platforms and 64G Fabric Switches",
-        "url": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches",
-        "source": "Cisco Blogs",
-        "published": "2026-12-16T15:16:52.000Z",
         "topics": [],
         "type": "article"
       },
