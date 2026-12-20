@@ -1,12 +1,23 @@
 {
-  "updatedAt": "2026-12-19T16:18:56.572Z",
+  "updatedAt": "2026-12-20T16:35:02.742Z",
   "industry": {
     "items": [
       {
-        "title": "Your agent’s answer was wrong. Every dashboard showed green.",
-        "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+        "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+        "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
         "source": "The New Stack",
-        "published": "2026-12-19T15:30:00.000Z",
+        "published": "2026-12-20T14:58:30.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+        "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+        "source": "The New Stack",
+        "published": "2026-12-19T16:30:00.000Z",
         "topics": [
           "development",
           "observability",
@@ -16,6 +27,17 @@
       {
         "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
         "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+        "source": "The New Stack",
+        "published": "2026-12-19T15:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+        "url": "https://thenewstack.io/ai-agent-observability-decisions/",
         "source": "The New Stack",
         "published": "2026-12-19T15:30:00.000Z",
         "topics": [
@@ -121,6 +143,16 @@
         ]
       },
       {
+        "title": "What’s new with Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+        "source": "Google Cloud Blog",
+        "published": "2026-12-18T17:00:00.000Z",
+        "topics": [
+          "networking",
+          "development"
+        ]
+      },
+      {
         "title": "88+ top gen AI how-to guides for enterprise",
         "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
         "source": "Google Cloud Blog",
@@ -131,8 +163,8 @@
         ]
       },
       {
-        "title": "What’s new with Google Cloud",
-        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+        "title": "The year in Google Cloud - 2026",
+        "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
         "source": "Google Cloud Blog",
         "published": "2026-12-18T17:00:00.000Z",
         "topics": [
@@ -153,16 +185,6 @@
       {
         "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
         "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-18T17:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "The year in Google Cloud - 2026",
-        "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
         "source": "Google Cloud Blog",
         "published": "2026-12-18T17:00:00.000Z",
         "topics": [
@@ -239,26 +261,6 @@
         "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
         "source": "The New Stack",
         "published": "2026-12-18T16:01:47.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Adding custom CodeQL queries to Code Scanning",
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-        "source": "GitHub Blog",
-        "published": "2026-12-18T16:00:00.000Z",
-        "topics": [
-          "development"
-        ]
-      },
-      {
-        "title": "Cost observability is the missing link between your AI pipeline and your CFO",
-        "url": "https://thenewstack.io/ai-cost-observability-cfo/",
-        "source": "The New Stack",
-        "published": "2026-12-18T16:00:00.000Z",
         "topics": [
           "development",
           "observability",
