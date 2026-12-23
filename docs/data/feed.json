@@ -1,7 +1,113 @@
 {
-  "updatedAt": "2026-12-22T18:33:54.020Z",
+  "updatedAt": "2026-12-23T18:28:19.882Z",
   "industry": {
     "items": [
+      {
+        "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+        "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+        "source": "The New Stack",
+        "published": "2026-12-23T18:11:58.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+        "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+        "source": "The New Stack",
+        "published": "2026-12-23T17:00:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Agentic AI resilience requires more than automating SRE firefighting",
+        "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
+        "source": "The New Stack",
+        "published": "2026-12-23T15:00:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Hyrum’s law: When AI coding choices become dependencies",
+        "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
+        "source": "The New Stack",
+        "published": "2026-12-23T14:30:00.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "source": "OpenAI Blog",
+        "published": "2026-12-23T00:00:00.000Z",
+        "topics": [
+          "ai",
+          "development"
+        ]
+      },
+      {
+        "title": "Enable serverless tracing with Single Step Instrumentation",
+        "url": "https://www.datadoghq.com/blog/serverless-single-step-instrumentation/",
+        "source": "Datadog Engineering",
+        "published": "2026-12-23T00:00:00.000Z",
+        "topics": [
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "Building the fastest, cheapest high-interactivity inference stack with BitsEvolve",
+        "url": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/",
+        "source": "Datadog Engineering",
+        "published": "2026-12-23T00:00:00.000Z",
+        "topics": [
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "Introducing Autonomous WAF: The attack is in the pattern",
+        "url": "https://blog.cloudflare.com/autonomous-waf/",
+        "source": "Cloudflare Blog",
+        "published": "2026-12-22T20:50:57.000Z",
+        "topics": [
+          "networking",
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "source": "OpenAI Blog",
+        "published": "2026-12-22T19:00:00.000Z",
+        "topics": [
+          "ai",
+          "development"
+        ]
+      },
+      {
+        "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
+        "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+        "source": "The New Stack",
+        "published": "2026-12-22T18:33:41.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
       {
         "title": "How we built UDP flood protection for Cloudflare Realtime",
         "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
@@ -89,6 +195,16 @@
         ]
       },
       {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "source": "OpenAI Blog",
+        "published": "2026-12-22T12:00:00.000Z",
+        "topics": [
+          "ai",
+          "development"
+        ]
+      },
+      {
         "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
         "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
         "source": "The New Stack",
@@ -120,6 +236,16 @@
         ]
       },
       {
+        "title": "Charting the course for AI in government: What we learned from the cloud",
+        "url": "https://www.datadoghq.com/blog/government-ai-adoption-cloud-lessons/",
+        "source": "Datadog Engineering",
+        "published": "2026-12-22T00:00:00.000Z",
+        "topics": [
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
         "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
         "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
         "source": "The New Stack",
@@ -140,137 +266,27 @@
           "observability",
           "networking"
         ]
-      },
-      {
-        "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
-        "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
-        "source": "The New Stack",
-        "published": "2026-12-21T20:00:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
-        "url": "https://thenewstack.io/claude-3d-builds-cad/",
-        "source": "The New Stack",
-        "published": "2026-12-21T19:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
-        "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
-        "source": "The New Stack",
-        "published": "2026-12-21T19:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Highlights from Git 2.98",
-        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-        "source": "GitHub Blog",
-        "published": "2026-12-21T17:30:16.000Z",
-        "topics": [
-          "development"
-        ]
-      },
-      {
-        "title": "What’s new in AI infrastructure and orchestration in December",
-        "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-21T17:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-        "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-        "source": "Google Cloud Blog",
-        "published": "2026-12-21T17:00:00.000Z",
-        "topics": [
-          "networking",
-          "development"
-        ]
-      },
-      {
-        "title": "Your traces look fine. Your context propagation is broken.",
-        "url": "https://thenewstack.io/context-propagation-silent-failures/",
-        "source": "The New Stack",
-        "published": "2026-12-21T16:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Every major cloud now has an MCP server, and each one logs agent actions differently",
-        "url": "https://thenewstack.io/mcp-server-security-checks/",
-        "source": "The New Stack",
-        "published": "2026-12-21T16:16:13.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "These are the Copilot skills GitHub employees use every day",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-        "source": "GitHub Blog",
-        "published": "2026-12-21T16:00:00.000Z",
-        "topics": [
-          "development"
-        ]
-      },
-      {
-        "title": "JetBrains says the IDE is “going away.” Here’s what it’s building instead.",
-        "url": "https://thenewstack.io/jetbrains-agentic-sdlc-announcement/",
-        "source": "The New Stack",
-        "published": "2026-12-21T16:00:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Scanning more won’t save security teams from the AI vulnerability surge",
-        "url": "https://thenewstack.io/beyond-scanning-ai-vulnerabilities/",
-        "source": "The New Stack",
-        "published": "2026-12-21T15:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Store and query sensor data in Python without running a database",
-        "url": "https://thenewstack.io/python-sensor-data-influxdb/",
-        "source": "The New Stack",
-        "published": "2026-12-21T14:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
       }
     ]
   },
   "cisco": {
     "items": [
+      {
+        "title": "Project Quarry Expands to Detecting Memory Poisoning in AI Agents",
+        "url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
+        "source": "Cisco Blogs",
+        "published": "2026-12-23T17:34:13.000Z",
+        "topics": [],
+        "type": "article"
+      },
+      {
+        "title": "Day 3: Introduction to Vim: Edit Configs and Scripts Faster from the Command Line",
+        "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-3",
+        "source": "Cisco Blogs",
+        "published": "2026-12-23T16:00:53.000Z",
+        "topics": [],
+        "type": "article"
+      },
       {
         "title": "The Exploitation Gap Is Widening — What 2027 Likely Holds",
         "url": "https://blogs.cisco.com/security/the-exploitation-gap-is-widening",
@@ -324,22 +340,6 @@
         "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action",
         "source": "Cisco Blogs",
         "published": "2026-12-21T19:30:12.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "As Human Clicks Expand to Agent Swarms, How Must SASE Transform?",
-        "url": "https://blogs.cisco.com/security/as-human-clicks-expand-to-agent-swarms-how-must-sase-transform",
-        "source": "Cisco Blogs",
-        "published": "2026-12-21T19:30:10.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "E-Rate Funding Year 2027 FCC Form 471 Filing Window Opens",
-        "url": "https://blogs.cisco.com/industries/e-rate-funding-year-2027-fcc-form-471-filing-window-opens",
-        "source": "Cisco Blogs",
-        "published": "2026-12-21T16:00:46.000Z",
         "topics": [],
         "type": "article"
       },
