@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-23T18:28:19.882Z",
+  "updatedAt": "2026-12-25T18:08:34.869Z",
   "industry": {
     "items": [
+      {
+        "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+        "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+        "source": "The New Stack",
+        "published": "2026-12-25T16:16:42.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+        "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+        "source": "The New Stack",
+        "published": "2026-12-24T20:17:09.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+        "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+        "source": "The New Stack",
+        "published": "2026-12-24T19:09:02.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+        "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+        "source": "The New Stack",
+        "published": "2026-12-23T22:25:48.000Z",
+        "topics": [
+          "development",
+          "observability",
+          "networking"
+        ]
+      },
+      {
+        "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+        "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+        "source": "Cloudflare Blog",
+        "published": "2026-12-23T20:11:04.000Z",
+        "topics": [
+          "networking",
+          "observability",
+          "monitoring"
+        ]
+      },
       {
         "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
         "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
@@ -57,6 +112,16 @@
         ]
       },
       {
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "source": "OpenAI Blog",
+        "published": "2026-12-23T00:00:00.000Z",
+        "topics": [
+          "ai",
+          "development"
+        ]
+      },
+      {
         "title": "Enable serverless tracing with Single Step Instrumentation",
         "url": "https://www.datadoghq.com/blog/serverless-single-step-instrumentation/",
         "source": "Datadog Engineering",
@@ -69,6 +134,16 @@
       {
         "title": "Building the fastest, cheapest high-interactivity inference stack with BitsEvolve",
         "url": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/",
+        "source": "Datadog Engineering",
+        "published": "2026-12-23T00:00:00.000Z",
+        "topics": [
+          "observability",
+          "monitoring"
+        ]
+      },
+      {
+        "title": "Monitor custom and legacy data jobs with OpenLineage",
+        "url": "https://www.datadoghq.com/blog/openlineage-custom-jobs/",
         "source": "Datadog Engineering",
         "published": "2026-12-23T00:00:00.000Z",
         "topics": [
@@ -193,84 +268,35 @@
           "observability",
           "networking"
         ]
-      },
-      {
-        "title": "An update on OpenAI’s approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "source": "OpenAI Blog",
-        "published": "2026-12-22T12:00:00.000Z",
-        "topics": [
-          "ai",
-          "development"
-        ]
-      },
-      {
-        "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
-        "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
-        "source": "The New Stack",
-        "published": "2026-12-22T08:00:56.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Opening an OpenAI Office in Canada",
-        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-        "source": "OpenAI Blog",
-        "published": "2026-12-22T00:00:00.000Z",
-        "topics": [
-          "ai",
-          "development"
-        ]
-      },
-      {
-        "title": "Collect ECS Managed Instances logs without sidecars using the Datadog Agent",
-        "url": "https://www.datadoghq.com/blog/ecs-managed-instances-log-collection/",
-        "source": "Datadog Engineering",
-        "published": "2026-12-22T00:00:00.000Z",
-        "topics": [
-          "observability",
-          "monitoring"
-        ]
-      },
-      {
-        "title": "Charting the course for AI in government: What we learned from the cloud",
-        "url": "https://www.datadoghq.com/blog/government-ai-adoption-cloud-lessons/",
-        "source": "Datadog Engineering",
-        "published": "2026-12-22T00:00:00.000Z",
-        "topics": [
-          "observability",
-          "monitoring"
-        ]
-      },
-      {
-        "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
-        "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
-        "source": "The New Stack",
-        "published": "2026-12-21T20:30:00.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
-      },
-      {
-        "title": "Deploying durable Kubernetes in the AI era",
-        "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
-        "source": "The New Stack",
-        "published": "2026-12-21T20:22:23.000Z",
-        "topics": [
-          "development",
-          "observability",
-          "networking"
-        ]
       }
     ]
   },
   "cisco": {
     "items": [
+      {
+        "title": "Day 5: Git for Network Engineers: Track and Share Your Configs and Scripts",
+        "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-5",
+        "source": "Cisco Blogs",
+        "published": "2026-12-25T16:00:42.000Z",
+        "topics": [],
+        "type": "article"
+      },
+      {
+        "title": "Day 4: Configure Your First ACL: A Hands-On Start to Network Security",
+        "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-4",
+        "source": "Cisco Blogs",
+        "published": "2026-12-24T16:00:08.000Z",
+        "topics": [],
+        "type": "article"
+      },
+      {
+        "title": "NoteStradamus: Notes to Predict Closed LLM Behavior",
+        "url": "https://blogs.cisco.com/ai/notestradamus-notes-to-predict-closed-llm-behavior",
+        "source": "Cisco Blogs",
+        "published": "2026-12-23T19:49:09.000Z",
+        "topics": [],
+        "type": "article"
+      },
       {
         "title": "Project Quarry Expands to Detecting Memory Poisoning in AI Agents",
         "url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
@@ -316,30 +342,6 @@
         "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-2",
         "source": "Cisco Blogs",
         "published": "2026-12-22T16:00:01.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift",
-        "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift",
-        "source": "Cisco Blogs",
-        "published": "2026-12-21T19:30:43.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "Beyond Detection: Prove the Recovery",
-        "url": "https://blogs.cisco.com/security/beyond-detection-prove-the-recovery",
-        "source": "Cisco Blogs",
-        "published": "2026-12-21T19:30:31.000Z",
-        "topics": [],
-        "type": "article"
-      },
-      {
-        "title": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
-        "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action",
-        "source": "Cisco Blogs",
-        "published": "2026-12-21T19:30:12.000Z",
         "topics": [],
         "type": "article"
       },
@@ -396,8 +398,8 @@
   "thousandeyes": {
     "items": [
       {
-        "title": "Domain Verification for New Default Routing Rules",
-        "url": "https://docs.thousandeyes.com/whats-new/changelog#domain-verification-for-new-default-routing-rules",
+        "title": "Domain Verification for New Default Routing Rules and SAML JIT",
+        "url": "https://docs.thousandeyes.com/whats-new/changelog#domain-verification-for-new-default-routing-rules-and-saml-jit",
         "source": "Release Notes",
         "published": "2026-12-22T00:00:00.000Z",
         "type": "release"
